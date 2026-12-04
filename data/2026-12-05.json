@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-05",
+  "news": [
+    {
+      "title": "小林制药毒保健品已致数百人死亡",
+      "title_en": "小林制药毒保健品已致数百人死亡",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "262626"
+    },
+    {
+      "title": "特斯拉FSD付费租赁体验",
+      "title_en": "特斯拉FSD付费租赁体验",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "186794"
+    },
+    {
+      "title": "千问和许飞就这样拿下大芒果",
+      "title_en": "千问和许飞就这样拿下大芒果",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%83%E9%97%AE%E5%92%8C%E8%AE%B8%E9%A3%9E%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%8B%BF%E4%B8%8B%E5%A4%A7%E8%8A%92%E6%9E%9C",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "163313"
+    },
+    {
+      "title": "唐嫣新剧一个月房贷还八万",
+      "title_en": "唐嫣新剧一个月房贷还八万",
+      "url": "https://s.weibo.com/weibo?q=%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "163110"
+    },
+    {
+      "title": "肖战喜欢孙燕姿整整21年",
+      "title_en": "肖战喜欢孙燕姿整整21年",
+      "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "75050"
+    },
+    {
+      "title": "张佳宁高龄产妇",
+      "title_en": "张佳宁高龄产妇",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "68491"
+    },
+    {
+      "title": "网友找芒果tv退会员费",
+      "title_en": "网友找芒果tv退会员费",
+      "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E6%89%BE%E8%8A%92%E6%9E%9Ctv%E9%80%80%E4%BC%9A%E5%91%98%E8%B4%B9",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "61951"
+    },
+    {
+      "title": "非农 美联储",
+      "title_en": "非农 美联储",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%9E%E5%86%9C%20%E7%BE%8E%E8%81%94%E5%82%A8",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "53331"
+    },
+    {
+      "title": "特斯拉6.4万FSD开推",
+      "title_en": "特斯拉6.4万FSD开推",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%896.4%E4%B8%87FSD%E5%BC%80%E6%8E%A8",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "42836"
+    },
+    {
+      "title": "",
+      "title_en": "",
+      "url": "https://www.baidu.com/s?wd=",
+      "platform": "百度",
+      "platform_en": "Baidu",
+      "hot_value": ""
+    },
+    {
+      "title": "中国女足三连胜零失球夺冠",
+      "title_en": "中国女足三连胜零失球夺冠",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E8%B6%B3%E4%B8%89%E8%BF%9E%E8%83%9C%E9%9B%B6%E5%A4%B1%E7%90%83%E5%A4%BA%E5%86%A0",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/1ffd3dda2fb25293f781de2babd65272b798f1e8.jpg",
+      "hot_value": "TOP1"
+    },
+    {
+      "title": "KRX官宣新阵容 Viper登场",
+      "title_en": "KRX官宣新阵容 Viper登场",
+      "url": "https://search.bilibili.com/all?keyword=KRX%E5%AE%98%E5%AE%A3%E6%96%B0%E9%98%B5%E5%AE%B9%20Viper%E7%99%BB%E5%9C%BA",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/a8c1a3d3f45f3d8358a81f9c1d8b6f2e44f75179.jpg",
+      "hot_value": "TOP2"
+    },
+    {
+      "title": "国产第三代电磁枪有何升级",
+      "title_en": "国产第三代电磁枪有何升级",
+      "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E7%AC%AC%E4%B8%89%E4%BB%A3%E7%94%B5%E7%A3%81%E6%9E%AA%E6%9C%89%E4%BD%95%E5%8D%87%E7%BA%A7",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/dae76e91bbef3ecd5a37207c17dc6f6f47c423d1.jpg",
+      "hot_value": "TOP3"
+    },
+    {
+      "title": "5页AI论文攻克百年数学难题",
+      "title_en": "5页AI论文攻克百年数学难题",
+      "url": "https://search.bilibili.com/all?keyword=5%E9%A1%B5AI%E8%AE%BA%E6%96%87%E6%94%BB%E5%85%8B%E7%99%BE%E5%B9%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/9d67d73ad3a8bf5114d7a41721e65578ed7336c6.jpg",
+      "hot_value": "TOP4"
+    },
+    {
+      "title": "盯帧解析丝之歌DLC",
+      "title_en": "盯帧解析丝之歌DLC",
+      "url": "https://search.bilibili.com/all?keyword=%E7%9B%AF%E5%B8%A7%E8%A7%A3%E6%9E%90%E4%B8%9D%E4%B9%8B%E6%AD%8CDLC",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/51e84206ff6ff84bde8287fc79299e7aaa8a688d.jpg",
+      "hot_value": "TOP5"
+    },
+    {
+      "title": "神界 下周我们就越狱",
+      "title_en": "神界 下周我们就越狱",
+      "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E7%95%8C%20%E4%B8%8B%E5%91%A8%E6%88%91%E4%BB%AC%E5%B0%B1%E8%B6%8A%E7%8B%B1",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/6c296b50e707460e6acf79a5bee4e3ea71604f10.jpg",
+      "hot_value": "TOP6"
+    },
+    {
+      "title": "首款葫面屏手机UPhone18发布",
+      "title_en": "首款葫面屏手机UPhone18发布",
+      "url": "https://search.bilibili.com/all?keyword=%E9%A6%96%E6%AC%BE%E8%91%AB%E9%9D%A2%E5%B1%8F%E6%89%8B%E6%9C%BAUPhone18%E5%8F%91%E5%B8%83",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i2.hdslb.com/bfs/archive/d15c48cdd0bdf5b6b9867a51e0b1f8366ff5c52a.jpg",
+      "hot_value": "TOP7"
+    },
+    {
+      "title": "曾沛慈毛不易合唱好不容易",
+      "title_en": "曾沛慈毛不易合唱好不容易",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9B%BE%E6%B2%9B%E6%85%88%E6%AF%9B%E4%B8%8D%E6%98%93%E5%90%88%E5%94%B1%E5%A5%BD%E4%B8%8D%E5%AE%B9%E6%98%93",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/a7c3b0b0b8638d0722d9fa32e5852dbceb050a35.jpg",
+      "hot_value": "TOP8"
+    },
+    {
+      "title": "守护解放西的烧心爱情",
+      "title_en": "守护解放西的烧心爱情",
+      "url": "https://search.bilibili.com/all?keyword=%E5%AE%88%E6%8A%A4%E8%A7%A3%E6%94%BE%E8%A5%BF%E7%9A%84%E7%83%A7%E5%BF%83%E7%88%B1%E6%83%85",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/5715e0843100b16ae585779deb3aba71c702a299.jpg",
+      "hot_value": "TOP9"
+    },
+    {
+      "title": "黄仁勋听证会背后有哪些博弈",
+      "title_en": "黄仁勋听证会背后有哪些博弈",
+      "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E8%83%8C%E5%90%8E%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8D%9A%E5%BC%88",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/4aaabee56c720856f2e7fbaf0b0ff83e5dfed7d3.jpg",
+      "hot_value": "TOP10"
+    }
+  ],
+  "content": [
+    {
+      "title": "小林制药毒保健品已致数百人死亡",
+      "title_en": "小林制药毒保健品已致数百人死亡",
+      "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "262626"
+    },
+    {
+      "title": "特斯拉FSD付费租赁体验",
+      "title_en": "特斯拉FSD付费租赁体验",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "186794"
+    },
+    {
+      "title": "千问和许飞就这样拿下大芒果",
+      "title_en": "千问和许飞就这样拿下大芒果",
+      "url": "https://s.weibo.com/weibo?q=%E5%8D%83%E9%97%AE%E5%92%8C%E8%AE%B8%E9%A3%9E%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%8B%BF%E4%B8%8B%E5%A4%A7%E8%8A%92%E6%9E%9C",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "163313"
+    },
+    {
+      "title": "唐嫣新剧一个月房贷还八万",
+      "title_en": "唐嫣新剧一个月房贷还八万",
+      "url": "https://s.weibo.com/weibo?q=%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "163110"
+    },
+    {
+      "title": "肖战喜欢孙燕姿整整21年",
+      "title_en": "肖战喜欢孙燕姿整整21年",
+      "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "75050"
+    },
+    {
+      "title": "张佳宁高龄产妇",
+      "title_en": "张佳宁高龄产妇",
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "68491"
+    },
+    {
+      "title": "网友找芒果tv退会员费",
+      "title_en": "网友找芒果tv退会员费",
+      "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E6%89%BE%E8%8A%92%E6%9E%9Ctv%E9%80%80%E4%BC%9A%E5%91%98%E8%B4%B9",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "61951"
+    },
+    {
+      "title": "非农 美联储",
+      "title_en": "非农 美联储",
+      "url": "https://s.weibo.com/weibo?q=%E9%9D%9E%E5%86%9C%20%E7%BE%8E%E8%81%94%E5%82%A8",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "53331"
+    },
+    {
+      "title": "特斯拉6.4万FSD开推",
+      "title_en": "特斯拉6.4万FSD开推",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%896.4%E4%B8%87FSD%E5%BC%80%E6%8E%A8",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "42836"
+    },
+    {
+      "title": "",
+      "title_en": "",
+      "url": "https://www.baidu.com/s?wd=",
+      "platform": "百度",
+      "platform_en": "Baidu",
+      "hot_value": ""
+    },
+    {
+      "title": "中国女足三连胜零失球夺冠",
+      "title_en": "中国女足三连胜零失球夺冠",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E8%B6%B3%E4%B8%89%E8%BF%9E%E8%83%9C%E9%9B%B6%E5%A4%B1%E7%90%83%E5%A4%BA%E5%86%A0",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/1ffd3dda2fb25293f781de2babd65272b798f1e8.jpg",
+      "hot_value": "TOP1"
+    },
+    {
+      "title": "KRX官宣新阵容 Viper登场",
+      "title_en": "KRX官宣新阵容 Viper登场",
+      "url": "https://search.bilibili.com/all?keyword=KRX%E5%AE%98%E5%AE%A3%E6%96%B0%E9%98%B5%E5%AE%B9%20Viper%E7%99%BB%E5%9C%BA",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/a8c1a3d3f45f3d8358a81f9c1d8b6f2e44f75179.jpg",
+      "hot_value": "TOP2"
+    },
+    {
+      "title": "国产第三代电磁枪有何升级",
+      "title_en": "国产第三代电磁枪有何升级",
+      "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E7%AC%AC%E4%B8%89%E4%BB%A3%E7%94%B5%E7%A3%81%E6%9E%AA%E6%9C%89%E4%BD%95%E5%8D%87%E7%BA%A7",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/dae76e91bbef3ecd5a37207c17dc6f6f47c423d1.jpg",
+      "hot_value": "TOP3"
+    },
+    {
+      "title": "5页AI论文攻克百年数学难题",
+      "title_en": "5页AI论文攻克百年数学难题",
+      "url": "https://search.bilibili.com/all?keyword=5%E9%A1%B5AI%E8%AE%BA%E6%96%87%E6%94%BB%E5%85%8B%E7%99%BE%E5%B9%B4%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/9d67d73ad3a8bf5114d7a41721e65578ed7336c6.jpg",
+      "hot_value": "TOP4"
+    },
+    {
+      "title": "盯帧解析丝之歌DLC",
+      "title_en": "盯帧解析丝之歌DLC",
+      "url": "https://search.bilibili.com/all?keyword=%E7%9B%AF%E5%B8%A7%E8%A7%A3%E6%9E%90%E4%B8%9D%E4%B9%8B%E6%AD%8CDLC",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/51e84206ff6ff84bde8287fc79299e7aaa8a688d.jpg",
+      "hot_value": "TOP5"
+    },
+    {
+      "title": "神界 下周我们就越狱",
+      "title_en": "神界 下周我们就越狱",
+      "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E7%95%8C%20%E4%B8%8B%E5%91%A8%E6%88%91%E4%BB%AC%E5%B0%B1%E8%B6%8A%E7%8B%B1",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/6c296b50e707460e6acf79a5bee4e3ea71604f10.jpg",
+      "hot_value": "TOP6"
+    },
+    {
+      "title": "首款葫面屏手机UPhone18发布",
+      "title_en": "首款葫面屏手机UPhone18发布",
+      "url": "https://search.bilibili.com/all?keyword=%E9%A6%96%E6%AC%BE%E8%91%AB%E9%9D%A2%E5%B1%8F%E6%89%8B%E6%9C%BAUPhone18%E5%8F%91%E5%B8%83",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i2.hdslb.com/bfs/archive/d15c48cdd0bdf5b6b9867a51e0b1f8366ff5c52a.jpg",
+      "hot_value": "TOP7"
+    },
+    {
+      "title": "曾沛慈毛不易合唱好不容易",
+      "title_en": "曾沛慈毛不易合唱好不容易",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9B%BE%E6%B2%9B%E6%85%88%E6%AF%9B%E4%B8%8D%E6%98%93%E5%90%88%E5%94%B1%E5%A5%BD%E4%B8%8D%E5%AE%B9%E6%98%93",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/a7c3b0b0b8638d0722d9fa32e5852dbceb050a35.jpg",
+      "hot_value": "TOP8"
+    },
+    {
+      "title": "守护解放西的烧心爱情",
+      "title_en": "守护解放西的烧心爱情",
+      "url": "https://search.bilibili.com/all?keyword=%E5%AE%88%E6%8A%A4%E8%A7%A3%E6%94%BE%E8%A5%BF%E7%9A%84%E7%83%A7%E5%BF%83%E7%88%B1%E6%83%85",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/5715e0843100b16ae585779deb3aba71c702a299.jpg",
+      "hot_value": "TOP9"
+    },
+    {
+      "title": "黄仁勋听证会背后有哪些博弈",
+      "title_en": "黄仁勋听证会背后有哪些博弈",
+      "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E8%83%8C%E5%90%8E%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8D%9A%E5%BC%88",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/4aaabee56c720856f2e7fbaf0b0ff83e5dfed7d3.jpg",
+      "hot_value": "TOP10"
+    }
+  ],
+  "title": "2026-12-05 热点新闻汇总",
+  "update_time": "2026-12-05 06:01:00"
+}
