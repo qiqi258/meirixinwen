@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-24",
+  "news": [
+    {
+      "title": "程序员被AI烤到0.74",
+      "title_en": "程序员被AI烤到0.74",
+      "url": "https://s.weibo.com/weibo?q=%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A2%ABAI%E7%83%A4%E5%88%B00.74",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "133698"
+    },
+    {
+      "title": "村驴麻辣烫商品下架",
+      "title_en": "村驴麻辣烫商品下架",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%91%E9%A9%B4%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%95%86%E5%93%81%E4%B8%8B%E6%9E%B6",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "109754"
+    },
+    {
+      "title": "以制度确定性提振民企信心",
+      "title_en": "以制度确定性提振民企信心",
+      "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E5%88%B6%E5%BA%A6%E7%A1%AE%E5%AE%9A%E6%80%A7%E6%8F%90%E6%8C%AF%E6%B0%91%E4%BC%81%E4%BF%A1%E5%BF%83",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "92923"
+    },
+    {
+      "title": "郭二娃被执行死刑",
+      "title_en": "郭二娃被执行死刑",
+      "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "84484"
+    },
+    {
+      "title": "Anthropic宣布将对人类实施知识禁运",
+      "title_en": "Anthropic宣布将对人类实施知识禁运",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83813"
+    },
+    {
+      "title": "赵丽颖一级演员",
+      "title_en": "赵丽颖一级演员",
+      "url": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83648"
+    },
+    {
+      "title": "大鹏和大众安徽聊未来由我造",
+      "title_en": "大鹏和大众安徽聊未来由我造",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E9%B9%8F%E5%92%8C%E5%A4%A7%E4%BC%97%E5%AE%89%E5%BE%BD%E8%81%8A%E6%9C%AA%E6%9D%A5%E7%94%B1%E6%88%91%E9%80%A0",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83402"
+    },
+    {
+      "title": "金靖说不去拍戏可能连配角都保不住了",
+      "title_en": "金靖说不去拍戏可能连配角都保不住了",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%9D%96%E8%AF%B4%E4%B8%8D%E5%8E%BB%E6%8B%8D%E6%88%8F%E5%8F%AF%E8%83%BD%E8%BF%9E%E9%85%8D%E8%A7%92%E9%83%BD%E4%BF%9D%E4%B8%8D%E4%BD%8F%E4%BA%86",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83374"
+    },
+    {
+      "title": "C罗夺得沙特超级杯冠军",
+      "title_en": "C罗夺得沙特超级杯冠军",
+      "url": "https://s.weibo.com/weibo?q=C%E7%BD%97%E5%A4%BA%E5%BE%97%E6%B2%99%E7%89%B9%E8%B6%85%E7%BA%A7%E6%9D%AF%E5%86%A0%E5%86%9B",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83083"
+    },
+    {
+      "title": "山西运城一厂区爆炸",
+      "title_en": "山西运城一厂区爆炸",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "58195"
+    },
+    {
+      "title": "",
+      "title_en": "",
+      "url": "https://www.baidu.com/s?wd=",
+      "platform": "百度",
+      "platform_en": "Baidu",
+      "hot_value": ""
+    },
+    {
+      "title": "寒潮又来了",
+      "title_en": "寒潮又来了",
+      "url": "https://search.bilibili.com/all?keyword=%E5%AF%92%E6%BD%AE%E5%8F%88%E6%9D%A5%E4%BA%86",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/87ecd96fd1bc5942aeed7f057da75a2d09842722.jpg",
+      "hot_value": "TOP1"
+    },
+    {
+      "title": "贾冰冷面本面教程来了",
+      "title_en": "贾冰冷面本面教程来了",
+      "url": "https://search.bilibili.com/all?keyword=%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E6%9C%AC%E9%9D%A2%E6%95%99%E7%A8%8B%E6%9D%A5%E4%BA%86",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/22074099974de094d2b44d119d9ba390f2127317.jpg",
+      "hot_value": "TOP2"
+    },
+    {
+      "title": "Knight荣获2026年度MVP",
+      "title_en": "Knight荣获2026年度MVP",
+      "url": "https://search.bilibili.com/all?keyword=Knight%E8%8D%A3%E8%8E%B72026%E5%B9%B4%E5%BA%A6MVP",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/fd21ff2c9aed5ffe63314d91ad670fbbcbb27423.jpg",
+      "hot_value": "TOP3"
+    },
+    {
+      "title": "DDR5现货价格持续下跌",
+      "title_en": "DDR5现货价格持续下跌",
+      "url": "https://search.bilibili.com/all?keyword=DDR5%E7%8E%B0%E8%B4%A7%E4%BB%B7%E6%A0%BC%E6%8C%81%E7%BB%AD%E4%B8%8B%E8%B7%8C",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/12dc87fb45bcbb87fc0d227571d13a232dd29c72.jpg",
+      "hot_value": "TOP4"
+    },
+    {
+      "title": "Kimi回应额度争议",
+      "title_en": "Kimi回应额度争议",
+      "url": "https://search.bilibili.com/all?keyword=Kimi%E5%9B%9E%E5%BA%94%E9%A2%9D%E5%BA%A6%E4%BA%89%E8%AE%AE",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/149e5acc78fc12bf7fb3e4ee4b31bc067333b7af.jpg",
+      "hot_value": "TOP5"
+    },
+    {
+      "title": "吴一把是什么梗",
+      "title_en": "吴一把是什么梗",
+      "url": "https://search.bilibili.com/all?keyword=%E5%90%B4%E4%B8%80%E6%8A%8A%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/8230ab5d1c82131d13c6b465e8d8c3ff4957edcf.jpg",
+      "hot_value": "TOP6"
+    },
+    {
+      "title": "BLG全员当选年度最佳阵容",
+      "title_en": "BLG全员当选年度最佳阵容",
+      "url": "https://search.bilibili.com/all?keyword=BLG%E5%85%A8%E5%91%98%E5%BD%93%E9%80%89%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E9%98%B5%E5%AE%B9",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/4535eab4267e1aa07a28bfa8ab3a9e873d5f653f.jpg",
+      "hot_value": "TOP7"
+    },
+    {
+      "title": "毁灭大专是什么梗",
+      "title_en": "毁灭大专是什么梗",
+      "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%A4%A7%E4%B8%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/ef850066dbb4a96a11653ea2187e757cc1125bf6.jpg",
+      "hot_value": "TOP8"
+    },
+    {
+      "title": "三王代言人刘浩存官宣视频",
+      "title_en": "三王代言人刘浩存官宣视频",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E7%8E%8B%E4%BB%A3%E8%A8%80%E4%BA%BA%E5%88%98%E6%B5%A9%E5%AD%98%E5%AE%98%E5%AE%A3%E8%A7%86%E9%A2%91",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/9bb24e92bbbbde2b167212d29af32e45aa122b0b.jpg",
+      "hot_value": "TOP9"
+    }
+  ],
+  "content": [
+    {
+      "title": "程序员被AI烤到0.74",
+      "title_en": "程序员被AI烤到0.74",
+      "url": "https://s.weibo.com/weibo?q=%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A2%ABAI%E7%83%A4%E5%88%B00.74",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "133698"
+    },
+    {
+      "title": "村驴麻辣烫商品下架",
+      "title_en": "村驴麻辣烫商品下架",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%91%E9%A9%B4%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%95%86%E5%93%81%E4%B8%8B%E6%9E%B6",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "109754"
+    },
+    {
+      "title": "以制度确定性提振民企信心",
+      "title_en": "以制度确定性提振民企信心",
+      "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E5%88%B6%E5%BA%A6%E7%A1%AE%E5%AE%9A%E6%80%A7%E6%8F%90%E6%8C%AF%E6%B0%91%E4%BC%81%E4%BF%A1%E5%BF%83",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "92923"
+    },
+    {
+      "title": "郭二娃被执行死刑",
+      "title_en": "郭二娃被执行死刑",
+      "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "84484"
+    },
+    {
+      "title": "Anthropic宣布将对人类实施知识禁运",
+      "title_en": "Anthropic宣布将对人类实施知识禁运",
+      "url": "https://s.weibo.com/weibo?q=Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83813"
+    },
+    {
+      "title": "赵丽颖一级演员",
+      "title_en": "赵丽颖一级演员",
+      "url": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83648"
+    },
+    {
+      "title": "大鹏和大众安徽聊未来由我造",
+      "title_en": "大鹏和大众安徽聊未来由我造",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E9%B9%8F%E5%92%8C%E5%A4%A7%E4%BC%97%E5%AE%89%E5%BE%BD%E8%81%8A%E6%9C%AA%E6%9D%A5%E7%94%B1%E6%88%91%E9%80%A0",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83402"
+    },
+    {
+      "title": "金靖说不去拍戏可能连配角都保不住了",
+      "title_en": "金靖说不去拍戏可能连配角都保不住了",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%9D%96%E8%AF%B4%E4%B8%8D%E5%8E%BB%E6%8B%8D%E6%88%8F%E5%8F%AF%E8%83%BD%E8%BF%9E%E9%85%8D%E8%A7%92%E9%83%BD%E4%BF%9D%E4%B8%8D%E4%BD%8F%E4%BA%86",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83374"
+    },
+    {
+      "title": "C罗夺得沙特超级杯冠军",
+      "title_en": "C罗夺得沙特超级杯冠军",
+      "url": "https://s.weibo.com/weibo?q=C%E7%BD%97%E5%A4%BA%E5%BE%97%E6%B2%99%E7%89%B9%E8%B6%85%E7%BA%A7%E6%9D%AF%E5%86%A0%E5%86%9B",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "83083"
+    },
+    {
+      "title": "山西运城一厂区爆炸",
+      "title_en": "山西运城一厂区爆炸",
+      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "58195"
+    },
+    {
+      "title": "",
+      "title_en": "",
+      "url": "https://www.baidu.com/s?wd=",
+      "platform": "百度",
+      "platform_en": "Baidu",
+      "hot_value": ""
+    },
+    {
+      "title": "寒潮又来了",
+      "title_en": "寒潮又来了",
+      "url": "https://search.bilibili.com/all?keyword=%E5%AF%92%E6%BD%AE%E5%8F%88%E6%9D%A5%E4%BA%86",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/87ecd96fd1bc5942aeed7f057da75a2d09842722.jpg",
+      "hot_value": "TOP1"
+    },
+    {
+      "title": "贾冰冷面本面教程来了",
+      "title_en": "贾冰冷面本面教程来了",
+      "url": "https://search.bilibili.com/all?keyword=%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E6%9C%AC%E9%9D%A2%E6%95%99%E7%A8%8B%E6%9D%A5%E4%BA%86",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/22074099974de094d2b44d119d9ba390f2127317.jpg",
+      "hot_value": "TOP2"
+    },
+    {
+      "title": "Knight荣获2026年度MVP",
+      "title_en": "Knight荣获2026年度MVP",
+      "url": "https://search.bilibili.com/all?keyword=Knight%E8%8D%A3%E8%8E%B72026%E5%B9%B4%E5%BA%A6MVP",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/fd21ff2c9aed5ffe63314d91ad670fbbcbb27423.jpg",
+      "hot_value": "TOP3"
+    },
+    {
+      "title": "DDR5现货价格持续下跌",
+      "title_en": "DDR5现货价格持续下跌",
+      "url": "https://search.bilibili.com/all?keyword=DDR5%E7%8E%B0%E8%B4%A7%E4%BB%B7%E6%A0%BC%E6%8C%81%E7%BB%AD%E4%B8%8B%E8%B7%8C",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/12dc87fb45bcbb87fc0d227571d13a232dd29c72.jpg",
+      "hot_value": "TOP4"
+    },
+    {
+      "title": "Kimi回应额度争议",
+      "title_en": "Kimi回应额度争议",
+      "url": "https://search.bilibili.com/all?keyword=Kimi%E5%9B%9E%E5%BA%94%E9%A2%9D%E5%BA%A6%E4%BA%89%E8%AE%AE",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/149e5acc78fc12bf7fb3e4ee4b31bc067333b7af.jpg",
+      "hot_value": "TOP5"
+    },
+    {
+      "title": "吴一把是什么梗",
+      "title_en": "吴一把是什么梗",
+      "url": "https://search.bilibili.com/all?keyword=%E5%90%B4%E4%B8%80%E6%8A%8A%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/8230ab5d1c82131d13c6b465e8d8c3ff4957edcf.jpg",
+      "hot_value": "TOP6"
+    },
+    {
+      "title": "BLG全员当选年度最佳阵容",
+      "title_en": "BLG全员当选年度最佳阵容",
+      "url": "https://search.bilibili.com/all?keyword=BLG%E5%85%A8%E5%91%98%E5%BD%93%E9%80%89%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E9%98%B5%E5%AE%B9",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/4535eab4267e1aa07a28bfa8ab3a9e873d5f653f.jpg",
+      "hot_value": "TOP7"
+    },
+    {
+      "title": "毁灭大专是什么梗",
+      "title_en": "毁灭大专是什么梗",
+      "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%A4%A7%E4%B8%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/ef850066dbb4a96a11653ea2187e757cc1125bf6.jpg",
+      "hot_value": "TOP8"
+    },
+    {
+      "title": "三王代言人刘浩存官宣视频",
+      "title_en": "三王代言人刘浩存官宣视频",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E7%8E%8B%E4%BB%A3%E8%A8%80%E4%BA%BA%E5%88%98%E6%B5%A9%E5%AD%98%E5%AE%98%E5%AE%A3%E8%A7%86%E9%A2%91",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/9bb24e92bbbbde2b167212d29af32e45aa122b0b.jpg",
+      "hot_value": "TOP9"
+    }
+  ],
+  "title": "2026-12-24 热点新闻汇总",
+  "update_time": "2026-12-24 03:59:02"
+}
