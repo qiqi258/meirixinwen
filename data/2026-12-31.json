@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-31",
+  "news": [
+    {
+      "title": "这种后背痛不是肩周炎是心梗",
+      "title_en": "这种后背痛不是肩周炎是心梗",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "945569"
+    },
+    {
+      "title": "现在就出发",
+      "title_en": "现在就出发",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "706601"
+    },
+    {
+      "title": "节前市场供应丰富消费持续升温",
+      "title_en": "节前市场供应丰富消费持续升温",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%82%E5%89%8D%E5%B8%82%E5%9C%BA%E4%BE%9B%E5%BA%94%E4%B8%B0%E5%AF%8C%E6%B6%88%E8%B4%B9%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "521740"
+    },
+    {
+      "title": "和千玺一起期待更好的2027",
+      "title_en": "和千玺一起期待更好的2027",
+      "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E5%8D%83%E7%8E%BA%E4%B8%80%E8%B5%B7%E6%9C%9F%E5%BE%85%E6%9B%B4%E5%A5%BD%E7%9A%842027",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "509670"
+    },
+    {
+      "title": "科技巨头承认破坏性扫描纸质书训练AI",
+      "title_en": "科技巨头承认破坏性扫描纸质书训练AI",
+      "url": "https://s.weibo.com/weibo?q=%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "280340"
+    },
+    {
+      "title": "反诈老陈回应辞职后投资接连亏损",
+      "title_en": "反诈老陈回应辞职后投资接连亏损",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E5%9B%9E%E5%BA%94%E8%BE%9E%E8%81%8C%E5%90%8E%E6%8A%95%E8%B5%84%E6%8E%A5%E8%BF%9E%E4%BA%8F%E6%8D%9F",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "246747"
+    },
+    {
+      "title": "金价700多专柜1000多的原因",
+      "title_en": "金价700多专柜1000多的原因",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "245456"
+    },
+    {
+      "title": "跨年看林冲痛快清算拿下大结果",
+      "title_en": "跨年看林冲痛快清算拿下大结果",
+      "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E7%9C%8B%E6%9E%97%E5%86%B2%E7%97%9B%E5%BF%AB%E6%B8%85%E7%AE%97%E6%8B%BF%E4%B8%8B%E5%A4%A7%E7%BB%93%E6%9E%9C",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "244992"
+    },
+    {
+      "title": "曼联开场闪击桑德兰",
+      "title_en": "曼联开场闪击桑德兰",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94%E5%BC%80%E5%9C%BA%E9%97%AA%E5%87%BB%E6%A1%91%E5%BE%B7%E5%85%B0",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "244928"
+    },
+    {
+      "title": "越来越多攻击者尝试入侵银行系统",
+      "title_en": "越来越多攻击者尝试入侵银行系统",
+      "url": "https://s.weibo.com/weibo?q=%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "243272"
+    },
+    {
+      "title": "",
+      "title_en": "",
+      "url": "https://www.baidu.com/s?wd=",
+      "platform": "百度",
+      "platform_en": "Baidu",
+      "hot_value": ""
+    },
+    {
+      "title": "浓眉加盟后的勇士有多强",
+      "title_en": "浓眉加盟后的勇士有多强",
+      "url": "https://search.bilibili.com/all?keyword=%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%90%8E%E7%9A%84%E5%8B%87%E5%A3%AB%E6%9C%89%E5%A4%9A%E5%BC%BA",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i2.hdslb.com/bfs/archive/59bc02c637a8b6d5fae0a08d0f0ad857f17e6704.jpg",
+      "hot_value": "TOP1"
+    },
+    {
+      "title": "多款RTX显卡实现开核",
+      "title_en": "多款RTX显卡实现开核",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%AC%BERTX%E6%98%BE%E5%8D%A1%E5%AE%9E%E7%8E%B0%E5%BC%80%E6%A0%B8",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/eeefc29386869bf389b938eecf59f4faaaf12848.jpg",
+      "hot_value": "TOP2"
+    },
+    {
+      "title": "拆解AI打假论文背后利益链",
+      "title_en": "拆解AI打假论文背后利益链",
+      "url": "https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A3AI%E6%89%93%E5%81%87%E8%AE%BA%E6%96%87%E8%83%8C%E5%90%8E%E5%88%A9%E7%9B%8A%E9%93%BE",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/99ffd6a5bc0cdc62d677d0df5017d7021b6183f5.jpg",
+      "hot_value": "TOP3"
+    },
+    {
+      "title": "重庆狼队 北京WB",
+      "title_en": "重庆狼队 北京WB",
+      "url": "https://search.bilibili.com/all?keyword=%E9%87%8D%E5%BA%86%E7%8B%BC%E9%98%9F%20%E5%8C%97%E4%BA%ACWB",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/4eee1d166b47e8654e71568d29e8de7e42f643dc.jpg",
+      "hot_value": "TOP4"
+    },
+    {
+      "title": "2027俄乌战争将走向何方",
+      "title_en": "2027俄乌战争将走向何方",
+      "url": "https://search.bilibili.com/all?keyword=2027%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E5%B0%86%E8%B5%B0%E5%90%91%E4%BD%95%E6%96%B9",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/de6645f2e8dbeb8631fdc9608075d64c3c519b70.jpg",
+      "hot_value": "TOP5"
+    },
+    {
+      "title": "绝区零世界观pv",
+      "title_en": "绝区零世界观pv",
+      "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E4%B8%96%E7%95%8C%E8%A7%82pv",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/b0d188e11f9eb782a0374af81ec55c178ee77fe1.jpg",
+      "hot_value": "TOP6"
+    },
+    {
+      "title": "B站跨晚终极预告来了",
+      "title_en": "B站跨晚终极预告来了",
+      "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E6%99%9A%E7%BB%88%E6%9E%81%E9%A2%84%E5%91%8A%E6%9D%A5%E4%BA%86",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i2.hdslb.com/bfs/archive/26659add6fd7fda3bd00513dc34c914f313334a4.jpg",
+      "hot_value": "TOP7"
+    },
+    {
+      "title": "成都AG超玩会 长沙TES.A",
+      "title_en": "成都AG超玩会 长沙TES.A",
+      "url": "https://search.bilibili.com/all?keyword=%E6%88%90%E9%83%BDAG%E8%B6%85%E7%8E%A9%E4%BC%9A%20%E9%95%BF%E6%B2%99TES.A",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/c787c18208208b9ece9af23147f724f028bfd521.png",
+      "hot_value": "TOP8"
+    },
+    {
+      "title": "2026年度热歌热梗串烧",
+      "title_en": "2026年度热歌热梗串烧",
+      "url": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E7%83%AD%E6%AD%8C%E7%83%AD%E6%A2%97%E4%B8%B2%E7%83%A7",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/761eba9f689517c02748d951383ba8656188014d.jpg",
+      "hot_value": "TOP9"
+    }
+  ],
+  "content": [
+    {
+      "title": "这种后背痛不是肩周炎是心梗",
+      "title_en": "这种后背痛不是肩周炎是心梗",
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "945569"
+    },
+    {
+      "title": "现在就出发",
+      "title_en": "现在就出发",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "706601"
+    },
+    {
+      "title": "节前市场供应丰富消费持续升温",
+      "title_en": "节前市场供应丰富消费持续升温",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%82%E5%89%8D%E5%B8%82%E5%9C%BA%E4%BE%9B%E5%BA%94%E4%B8%B0%E5%AF%8C%E6%B6%88%E8%B4%B9%E6%8C%81%E7%BB%AD%E5%8D%87%E6%B8%A9",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "521740"
+    },
+    {
+      "title": "和千玺一起期待更好的2027",
+      "title_en": "和千玺一起期待更好的2027",
+      "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E5%8D%83%E7%8E%BA%E4%B8%80%E8%B5%B7%E6%9C%9F%E5%BE%85%E6%9B%B4%E5%A5%BD%E7%9A%842027",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "509670"
+    },
+    {
+      "title": "科技巨头承认破坏性扫描纸质书训练AI",
+      "title_en": "科技巨头承认破坏性扫描纸质书训练AI",
+      "url": "https://s.weibo.com/weibo?q=%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "280340"
+    },
+    {
+      "title": "反诈老陈回应辞职后投资接连亏损",
+      "title_en": "反诈老陈回应辞职后投资接连亏损",
+      "url": "https://s.weibo.com/weibo?q=%E5%8F%8D%E8%AF%88%E8%80%81%E9%99%88%E5%9B%9E%E5%BA%94%E8%BE%9E%E8%81%8C%E5%90%8E%E6%8A%95%E8%B5%84%E6%8E%A5%E8%BF%9E%E4%BA%8F%E6%8D%9F",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "246747"
+    },
+    {
+      "title": "金价700多专柜1000多的原因",
+      "title_en": "金价700多专柜1000多的原因",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "245456"
+    },
+    {
+      "title": "跨年看林冲痛快清算拿下大结果",
+      "title_en": "跨年看林冲痛快清算拿下大结果",
+      "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E7%9C%8B%E6%9E%97%E5%86%B2%E7%97%9B%E5%BF%AB%E6%B8%85%E7%AE%97%E6%8B%BF%E4%B8%8B%E5%A4%A7%E7%BB%93%E6%9E%9C",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "244992"
+    },
+    {
+      "title": "曼联开场闪击桑德兰",
+      "title_en": "曼联开场闪击桑德兰",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94%E5%BC%80%E5%9C%BA%E9%97%AA%E5%87%BB%E6%A1%91%E5%BE%B7%E5%85%B0",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "244928"
+    },
+    {
+      "title": "越来越多攻击者尝试入侵银行系统",
+      "title_en": "越来越多攻击者尝试入侵银行系统",
+      "url": "https://s.weibo.com/weibo?q=%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F",
+      "platform": "微博",
+      "platform_en": "Weibo",
+      "image_url": "",
+      "hot_value": "243272"
+    },
+    {
+      "title": "",
+      "title_en": "",
+      "url": "https://www.baidu.com/s?wd=",
+      "platform": "百度",
+      "platform_en": "Baidu",
+      "hot_value": ""
+    },
+    {
+      "title": "浓眉加盟后的勇士有多强",
+      "title_en": "浓眉加盟后的勇士有多强",
+      "url": "https://search.bilibili.com/all?keyword=%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%90%8E%E7%9A%84%E5%8B%87%E5%A3%AB%E6%9C%89%E5%A4%9A%E5%BC%BA",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i2.hdslb.com/bfs/archive/59bc02c637a8b6d5fae0a08d0f0ad857f17e6704.jpg",
+      "hot_value": "TOP1"
+    },
+    {
+      "title": "多款RTX显卡实现开核",
+      "title_en": "多款RTX显卡实现开核",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%AC%BERTX%E6%98%BE%E5%8D%A1%E5%AE%9E%E7%8E%B0%E5%BC%80%E6%A0%B8",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i0.hdslb.com/bfs/archive/eeefc29386869bf389b938eecf59f4faaaf12848.jpg",
+      "hot_value": "TOP2"
+    },
+    {
+      "title": "拆解AI打假论文背后利益链",
+      "title_en": "拆解AI打假论文背后利益链",
+      "url": "https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A3AI%E6%89%93%E5%81%87%E8%AE%BA%E6%96%87%E8%83%8C%E5%90%8E%E5%88%A9%E7%9B%8A%E9%93%BE",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/99ffd6a5bc0cdc62d677d0df5017d7021b6183f5.jpg",
+      "hot_value": "TOP3"
+    },
+    {
+      "title": "重庆狼队 北京WB",
+      "title_en": "重庆狼队 北京WB",
+      "url": "https://search.bilibili.com/all?keyword=%E9%87%8D%E5%BA%86%E7%8B%BC%E9%98%9F%20%E5%8C%97%E4%BA%ACWB",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/4eee1d166b47e8654e71568d29e8de7e42f643dc.jpg",
+      "hot_value": "TOP4"
+    },
+    {
+      "title": "2027俄乌战争将走向何方",
+      "title_en": "2027俄乌战争将走向何方",
+      "url": "https://search.bilibili.com/all?keyword=2027%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E5%B0%86%E8%B5%B0%E5%90%91%E4%BD%95%E6%96%B9",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/de6645f2e8dbeb8631fdc9608075d64c3c519b70.jpg",
+      "hot_value": "TOP5"
+    },
+    {
+      "title": "绝区零世界观pv",
+      "title_en": "绝区零世界观pv",
+      "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E4%B8%96%E7%95%8C%E8%A7%82pv",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/b0d188e11f9eb782a0374af81ec55c178ee77fe1.jpg",
+      "hot_value": "TOP6"
+    },
+    {
+      "title": "B站跨晚终极预告来了",
+      "title_en": "B站跨晚终极预告来了",
+      "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E6%99%9A%E7%BB%88%E6%9E%81%E9%A2%84%E5%91%8A%E6%9D%A5%E4%BA%86",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i2.hdslb.com/bfs/archive/26659add6fd7fda3bd00513dc34c914f313334a4.jpg",
+      "hot_value": "TOP7"
+    },
+    {
+      "title": "成都AG超玩会 长沙TES.A",
+      "title_en": "成都AG超玩会 长沙TES.A",
+      "url": "https://search.bilibili.com/all?keyword=%E6%88%90%E9%83%BDAG%E8%B6%85%E7%8E%A9%E4%BC%9A%20%E9%95%BF%E6%B2%99TES.A",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/c787c18208208b9ece9af23147f724f028bfd521.png",
+      "hot_value": "TOP8"
+    },
+    {
+      "title": "2026年度热歌热梗串烧",
+      "title_en": "2026年度热歌热梗串烧",
+      "url": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E7%83%AD%E6%AD%8C%E7%83%AD%E6%A2%97%E4%B8%B2%E7%83%A7",
+      "platform": "B站",
+      "platform_en": "Bilibili",
+      "image_url": "//i1.hdslb.com/bfs/archive/761eba9f689517c02748d951383ba8656188014d.jpg",
+      "hot_value": "TOP9"
+    }
+  ],
+  "title": "2026-12-31 热点新闻汇总",
+  "update_time": "2026-12-31 07:45:42"
+}
